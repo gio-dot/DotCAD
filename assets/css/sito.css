@@ -17,6 +17,7 @@ footer { border-top: 1px solid var(--bordo); padding: 16px 32px; color: var(--te
 .intestazione { display: flex; align-items: flex-end; justify-content: center; gap: 18px; margin-bottom: 20px; }
 .testata img { width: 128px; height: 128px; }
 .testata h1 { font-size: 52px; line-height: .8; margin: 0 0 8px; color: var(--blu); }
+.presentazione { display: block; width: 100%; height: auto; margin: 0 0 20px; border: 1px solid var(--bordo); border-radius: 8px; pointer-events: none; }
 .testata p { max-width: 640px; margin: 10px auto 22px; font-size: 18px; color: var(--tenue); }
 .bottone { display: inline-block; background: var(--verde); color: #fff; padding: 11px 26px; border-radius: 8px; text-decoration: none; font-weight: 600; }
 .bottone:hover { filter: brightness(1.08); }
