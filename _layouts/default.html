@@ -13,6 +13,7 @@
     <a class="marchio" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/favicon.png' | relative_url }}" alt="">DotCAD</a>
     <nav>
       <a {% if page.title == 'Home' %}class="attiva"{% endif %} href="{{ '/' | relative_url }}">Home</a>
+      <a {% if page.title == 'Screenshot' %}class="attiva"{% endif %} href="{{ '/screenshot.html' | relative_url }}">Screenshot</a>
       <a {% if page.title == 'Changelog' %}class="attiva"{% endif %} href="{{ '/changelog.html' | relative_url }}">Changelog</a>
     </nav>
   </aside>
