@@ -1,8 +1,13 @@
 {
-    "versione":  "0.9.0",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v0.9.0/DotCAD-0.9.0-setup.exe",
-    "sha256":  "beb6913066e31170a00a98207e4fcde1b1adb304e888e706f966574063dcfee2",
+    "versione":  "0.9.1",
+    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v0.9.1/DotCAD-0.9.1-setup.exe",
+    "sha256":  "1832f2de5ab5ed41563796f66962065b60c33b4ab6ceb5344a317c8237b3d632",
     "note":  [
-                 "Prima versione pubblica di DotCAD."
+                 "FBD con PLC e tabelle ingressi/uscite: gli ingressi comandano la logica e le uscite logiche comandano i morsetti.",
+                 "Lunghezza dei fili modificabile dai quadratini alle estremità del filo selezionato.",
+                 "Grafiche ridimensionabili con i quadratini.",
+                 "GRAFCET: il Reset tappe accetta anche ingressi dei PLC, uscite logiche e bobine ladder.",
+                 "Barre degli strumenti con pulsanti quadrati e uniformi.",
+                 "Icona dedicata per i file .cad associati a DotCAD."
              ]
 }
