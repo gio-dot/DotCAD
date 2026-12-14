@@ -1,13 +1,13 @@
 {
-    "versione":  "0.9.1",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v0.9.1/DotCAD-0.9.1-setup.exe",
-    "sha256":  "1832f2de5ab5ed41563796f66962065b60c33b4ab6ceb5344a317c8237b3d632",
+    "versione":  "0.9.2",
+    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v0.9.2/DotCAD-0.9.2-setup.exe",
+    "sha256":  "4eca7d188e6a98f8971ee45c6e070d9869722b455e9bc6b34e4d3d857addb33c",
     "note":  [
-                 "FBD con PLC e tabelle ingressi/uscite: gli ingressi comandano la logica e le uscite logiche comandano i morsetti.",
-                 "Lunghezza dei fili modificabile dai quadratini alle estremità del filo selezionato.",
-                 "Grafiche ridimensionabili con i quadratini.",
-                 "GRAFCET: il Reset tappe accetta anche ingressi dei PLC, uscite logiche e bobine ladder.",
-                 "Barre degli strumenti con pulsanti quadrati e uniformi.",
-                 "Icona dedicata per i file .cad associati a DotCAD."
+                 "Ladder: i contatti seguono anche il pulsante o l\u0027interruttore con lo stesso nome.",
+                 "Ladder: le bobine Set e Reset restano accese finché la memoria è attiva.",
+                 "Ladder: nome e funzione più vicini a contatti e bobine, senza sovrapposizioni.",
+                 "GRAFCET: le azioni temporizzate mostrano il tempo impostato e i secondi che mancano.",
+                 "GRAFCET: un pulsante NC cablato a un ingresso attiva il \"Reset tappe\" negato quando viene premuto.",
+                 "Fili e grafiche in corso di disegno hanno già il colore e lo spessore definitivi."
              ]
 }
