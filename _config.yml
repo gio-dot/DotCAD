@@ -3,3 +3,4 @@ description: Editor e simulatore di schemi elettrici, ladder e GRAFCET per la di
 lang: it
 url: "https://gio-dot.github.io"
 baseurl: "/DotCAD"
+exclude: [README.md]
