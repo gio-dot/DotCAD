@@ -12,7 +12,8 @@
   <aside class="lato">
     <a class="marchio" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/favicon.png' | relative_url }}" alt="">DotCAD</a>
     <nav>
-      <a class="attiva" href="{{ '/' | relative_url }}">Home</a>
+      <a {% if page.title == 'Home' %}class="attiva"{% endif %} href="{{ '/' | relative_url }}">Home</a>
+      <a {% if page.title == 'Changelog' %}class="attiva"{% endif %} href="{{ '/changelog.html' | relative_url }}">Changelog</a>
     </nav>
   </aside>
   <div class="pagina">
