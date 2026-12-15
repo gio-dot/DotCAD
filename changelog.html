@@ -6,6 +6,29 @@ title: Changelog
 <p>Le novità di ogni versione di DotCAD, dalla più recente.</p>
 
 <div class="riquadro">
+<strong>Versione 0.9.4 - 16/12/2026</strong>
+<ul class="novita">
+  <li>Salvataggio: i fili vengono scritti da sinistra a destra e dall'alto in basso, come richiede CADe_SIMU. Prima alcuni collegamenti (per esempio i morsetti di un relè) risultavano non alimentati aprendo il disegno nell'originale.</li>
+  <li>Controllo errori (DRC): non segnala più come corto le vie alternative scelte dall'operatore (per esempio sequenza fasi diretta o invertita sullo stesso carico).</li>
+  <li>Copia e Taglia (Ctrl+C, Ctrl+X e menu) ora prendono tutta la selezione, non solo l'ultimo elemento. I fili copiati non portano più il numero degli originali.</li>
+  <li>Protezioni: con un cortocircuito a valle scattano fusibili, interruttori automatici, magnetotermici (fase/fase e fase/neutro) e differenziali (dispersione verso terra). Scatta solo il dispositivo sul percorso del guasto, prima gli interruttori e poi i fusibili; si riarmano con un clic.</li>
+  <li>Resistenza trifase: non rialimenta più le altre fasi attraverso il centro stella (risolto lo strano effetto tra Q1 ed F7 nel disegno Tavola 2.11).</li>
+  <li>Relè termico 6007: il clic simula lo scatto e apre solo i contatti collegati con lo stesso nome; i poli di potenza restano chiusi.</li>
+  <li>Interblocco meccanico (2009): i due campi sono attivi di default; se i contatti di un nome sono azionati, quelli dell'altro nome non si azionano (le bobine sì). Nero con un lato azionato, rosso se si provano entrambi.</li>
+  <li>Relè di minima tensione (9044, 9045): una volta scattati si riarmano solo a mano, con un clic; lame e quadratini disegnati correttamente da aperti e da chiusi.</li>
+  <li>Interruttori 6000-6004: i quadratini restano attaccati alle lame anche da chiusi.</li>
+  <li>Presa elettrica (3020): quando è alimentata diventa gialla dentro con il contorno rosso più spesso.</li>
+  <li>Funzione dei componenti: ora si vede su tutti i componenti con la spunta Visualizza (esclusi GRAFCET), anche su presa, alimentatori, blocchi ladder, PLC e pneumatica; nelle lampade 9008 e 9009 il nome è più vicino al corpo.</li>
+  <li>Lettere dentro i relè (9040-9043, 1070-1073) centrate e corrette con la rotazione; nei motori la scritta interna segue il corpo e il nome mantiene la posizione.</li>
+  <li>Un filo che parte dalla calamita di un altro filo prende il colore di quel filo.</li>
+  <li>Modifica multipla: ora si cambia anche il colore delle lampadine e degli indicatori. Le spunte Visualizza dei collegamenti nascondono i nomi dei morsetti anche nei componenti 2D.</li>
+  <li>Nuova funzione Rinomina serie (menu Modifica e menu destro): numera i componenti selezionati con nome e numero di partenza, per esempio S4, S5, S6.</li>
+  <li>Informazioni: link al sito DotCAD e a BridgeVee; pulsanti allineati.</li>
+  <li>Barre degli strumenti: nuova posizione di partenza (Generale e Simulazione in alto; Fili, Componenti 2D, Modifica e Disegno sotto).</li>
+</ul>
+</div>
+
+<div class="riquadro">
 <strong>Versione 0.9.3 - 15/12/2026</strong>
 <ul class="novita">
   <li>Tabella ingressi: ora comanda anche gli oggetti dello schema elettrico con lo stesso nome (pulsanti, finecorsa, sensori, contatti).</li>
