@@ -22,7 +22,7 @@ title: Home
   </script>
   <p>Un <strong>editor/simulatore di nuova generazione</strong> per schemi elettrici civili e industriali, logica cablata e PLC (ladder, FBD, GRAFCET). Scritto da zero, gratuito per Windows, pensato per la scuola e compatibile con i file <code>.cad</code> di CADe_SIMU.</p>
   <a class="bottone" href="https://github.com/gio-dot/DotCAD/releases/latest">Scarica per Windows</a>
-  <span class="nota">Versione 0.9.4 - Windows 64 bit</span>
+  <span class="nota">Versione 0.9.5 - Windows 64 bit</span>
 </section>
 
 <h2>Caratteristiche principali</h2>
@@ -40,6 +40,7 @@ title: Home
   <li>Area di disegno centrata nello schermo e crocino che mostra l'origine.</li>
   <li>Barre degli strumenti posizionabili a piacere.</li>
   <li>Barre dei componenti posizionabili ed espandibili con descrizioni degli oggetti.</li>
+  <li>Ricerca degli oggetti della libreria per nome: scrivi qualche lettera e trovi subito il componente.</li>
   <li>Zoom continuo sul cursore e spostamento libero del foglio con il mouse: disegno sempre centrato dove serve.</li>
   <li>Pagina di revisione e modifica dei collegamenti da tastiera alle funzioni del programma: disegno più veloce e confortevole con i comandi rapidi configurabili.</li>
 </ul>
@@ -50,6 +51,7 @@ title: Home
   <li>Punte magnetiche su fili e pin dei componenti, percorsi a L automatici: il disegno diventa facilissimo e senza errori.</li>
   <li>Modellazione percorso fili con trascinamento: ottieni il disegno perfetto con pochi clic.</li>
   <li>Spostamento componenti con fili collegati e rimodellazione percorsi automatica.</li>
+  <li>Controllo errori attivo durante il disegno: DotCAD impedisce le sovrapposizioni tra oggetti, i fili che passano sotto i componenti, le linee grafiche attaccate a pin e fili e i collegamenti GRAFCET errati, rifiutando l'operazione con un messaggio.</li>
   <li>Nuovo editor di testo con testo multilinea e scelta del carattere.</li>
   <li>Nuovo inserimento immagini nel disegno: immagini multiple e opzioni porta avanti, indietro, primo piano, secondo piano.</li>
 </ul>
@@ -59,7 +61,9 @@ title: Home
 <ul class="novita">
   <li>Selezione oggetti solo compresi nel riquadro o solo toccati. Filtro oggetti nella selezione per fili, testi, oggetti, grafiche etc.</li>
   <li>Selezione multipla CTRL + clic.</li>
+  <li>Seleziona stesso nome: scegli un oggetto e con un comando selezioni tutti gli altri con lo stesso nome. Disponibile anche Seleziona tutto (Ctrl+A).</li>
   <li>Editing multiplo degli oggetti selezionati: nomi, spessori, colori, rotazione, specchio etc.</li>
+  <li>Rinomina in serie: numera automaticamente un gruppo di oggetti selezionati, per esempio S4, S5, S6.</li>
   <li>Selezione NET ed evidenzia NET: per editare o evidenziare interi NET in un colpo solo.</li>
   <li>Copia/incolla tra file diversi.</li>
 </ul>
@@ -70,9 +74,11 @@ title: Home
   <li>Controllo errori DRC: gli errori di collegamento, nomi sbagliati, cortocircuiti etc. sono segnalati con pallini viola e banner descrittivo.</li>
   <li>Suoni (disattivabili) per tutti gli elementi elettromeccanici e pneumatici.</li>
   <li>Collegamento diretto per la simulazione in <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener noreferrer"><strong>BridgeVee</strong></a> e <a href="https://factoryio.com/mhj-edition" target="_blank" rel="noopener noreferrer"><strong>Factory IO</strong></a>.</li>
+  <li>Simulazione locale o con software esterno: in locale le tabelle ingressi/uscite si comandano a mano; con BridgeVee o Factory IO collegati i comandi arrivano dal simulatore esterno.</li>
   <li>Consumo di risorse CPU minimo: velocità di simulazione anche su PC poco performanti.</li>
   <li>Visualizzazione e simulazione multipagina (fino a 4 finestre).</li>
   <li>GRAFCET ottimizzato con pin di reset al passo iniziale e stato delle transizioni evidenziato.</li>
+  <li>Numerazione automatica dei passi GRAFCET: numeri a mano i passi iniziali e DotCAD numera di seguito tutti i passi collegati.</li>
   <li>Menu di stampa con adattamento e centratura automatica.</li>
   <li>Backup e ripristino di tutte le impostazioni del programma su file.</li>
   <li>Aggiornamento automatico online.</li>

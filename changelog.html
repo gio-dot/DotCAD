@@ -6,6 +6,26 @@ title: Changelog
 <p>Le novità di ogni versione di DotCAD, dalla più recente.</p>
 
 <div class="riquadro">
+<strong>Versione 0.9.5 - 17/12/2026</strong>
+<ul class="novita">
+  <li>Aggiornamenti: il programma usa il proxy di Windows con le credenziali dell'utente (reti di scuole e aziende); se il controllo o lo scaricamento falliscono mostra il motivo e propone di aprire il sito per scaricare la versione con il browser.</li>
+  <li>Installazione: DotCAD compare sempre tra i programmi per i file .cad (Apri con e App predefinite); nuovo comando File &gt; Associa i file .cad a DotCAD.</li>
+  <li>GRAFCET: strumenti con nomi della norma (divergenza e convergenza in OR, linea doppia di parallelismo, divergenza e convergenza in AND); le sequenze si disegnano con due clic, come i fili; collegamenti e linee di parallelismo in blu scuro; il nome e la funzione delle transizioni si vedono sopra e sotto la condizione.</li>
+  <li>GRAFCET: non si possono più sovrapporre oggetti GRAFCET tra loro o con testi, né far passare una transizione a cavallo di un passo, né attaccare linee grafiche agli oggetti; l'operazione viene rifiutata con un messaggio.</li>
+  <li>Nuova funzione Numera i passi GRAFCET (menu Modifica e menu destro): i passi iniziali si numerano a mano, gli altri collegati proseguono la numerazione.</li>
+  <li>Regole di sicurezza valide anche per schemi elettrici, ladder e logica cablata: niente componenti uno sopra l'altro, niente fili che passano sotto un componente, niente linee grafiche che partono da morsetti o da fili. Il controllo errori (DRC) le segnala anche nei disegni esistenti.</li>
+  <li>Fili: un nuovo spezzone che parte dalla punta di un altro filo (anche ladder) prende lo stesso stile e si fonde subito con quello di partenza.</li>
+  <li>Nuovi comandi Seleziona tutto (Ctrl+A) e Seleziona stesso nome (menu Modifica e menu destro).</li>
+  <li>Ladder: la barra parte con morsetto + e filo rosso.</li>
+  <li>Simulazione: un morsetto di terra collegato a una fase o a un neutro mostra il banner di guasto, e salta il differenziale a monte; il morsetto di terra sul secondario di un trasformatore non dà dispersione.</li>
+  <li>Tabelle ingressi/uscite: titolo "interscambio con Simulatori", variabili di massimo 5 caratteri, campo Byte prima delle variabili e ben visibile, tolto il campo funzione; ingressi azzurri e uscite rosse.</li>
+  <li>Contatti 7000, 7002, 7003: nome spostato di mezzo quadretto a destra; fusibile 5005: nome un quadretto più a destra, alla stessa distanza dal corpo con rotazione e specchio.</li>
+  <li>Rimandi 4013 e 4014: il testo ruota con l'oggetto restando parallelo al corpo.</li>
+  <li>Ladder in simulazione: bobina attiva in blu come i contatti, rettangolo blu dei contatti più piccolo.</li>
+</ul>
+</div>
+
+<div class="riquadro">
 <strong>Versione 0.9.4 - 16/12/2026</strong>
 <ul class="novita">
   <li>Salvataggio: i fili vengono scritti da sinistra a destra e dall'alto in basso, per compatibilità CADe_SIMU. Prima alcuni collegamenti (per esempio i morsetti di un relè) risultavano non alimentati.</li>
