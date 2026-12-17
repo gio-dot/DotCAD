@@ -1,8 +1,12 @@
 {
-    "versione":  "0.9.5",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v0.9.5/DotCAD-0.9.5-setup.exe",
-    "sha256":  "61cad7e06e33086f19116911b11672fed4a3f8546c7779769c4e64e7bf10a33b",
+    "versione":  "1.0.0",
+    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.0.0/DotCAD-1.0.0-setup.exe",
+    "sha256":  "67e9681748391bddae59982d38040e552a499c939836b651f8a60b5c1ceba069",
     "note":  [
+                 "Versione 1.0.0 - DotCAD in cinque lingue: italiano, English, Español, Français, Deutsch. La lingua si sceglie in File \u003e Impostazioni \u003e Lingua (vale al prossimo avvio); l\u0027installer si apre nella lingua di Windows.",
+                 "Salvataggio automatico: interruttore nella barra Generale; ogni N minuti (Impostazioni \u003e Generali) salva i disegni modificati che hanno già un file.",
+                 "Simulazione: barre e pannelli laterali nascosti, resta la barra Simulazione con lo stop. Il numero di versione compare nel titolo della finestra.",
+                 "Informazioni: finestra al centro della finestra principale; nuovo link Segnala un problema, che apre le segnalazioni sul sito GitHub di DotCAD.",
                  "Aggiornamenti: il programma usa il proxy di Windows con le credenziali dell\u0027utente (reti di scuole e aziende); se il controllo o lo scaricamento falliscono mostra il motivo e propone di aprire il sito per scaricare la versione con il browser.",
                  "Installazione: DotCAD compare sempre tra i programmi per i file .cad (Apri con e App predefinite); nuovo comando File \u003e Associa i file .cad a DotCAD.",
                  "GRAFCET: strumenti con nomi della norma (divergenza e convergenza in OR, linea doppia di parallelismo, divergenza e convergenza in AND); le sequenze si disegnano con due clic, come i fili; collegamenti e linee di parallelismo in blu scuro; il nome e la funzione delle transizioni si vedono sopra e sotto la condizione.",
