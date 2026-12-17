@@ -1,0 +1,40 @@
+name: Segnala un problema / Report a problem
+description: Un errore, un comportamento strano o una traduzione sbagliata / A bug, odd behaviour or a wrong translation
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Puoi scrivere in italiano o in English. / You can write in Italian or English.
+
+        **Attenzione / Warning:** le segnalazioni sono pubbliche. Non allegare disegni con dati personali, della scuola o dell'azienda, né materiale coperto da diritti. Se serve, allega solo un ritaglio dello schema (immagine).
+        Issues are public. Do not attach drawings with personal, school or company data, or copyrighted material; if needed, attach just a cropped image of the diagram.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di DotCAD / DotCAD version
+      description: La trovi in Informazioni (o nel titolo della finestra) / See About (or the window title)
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: lingua
+    attributes:
+      label: Lingua del programma / Program language
+      options: [Italiano, English, Español, Français, Deutsch]
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa è successo / What happened
+      description: Cosa stavi facendo e cosa hai visto / What you were doing and what you saw
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Cosa ti aspettavi / What you expected
+  - type: textarea
+    id: passi
+    attributes:
+      label: Come ripeterlo / Steps to reproduce
+      description: I passaggi, se li conosci. Un'immagine aiuta / The steps, if you know them. A screenshot helps

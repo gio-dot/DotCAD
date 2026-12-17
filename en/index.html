@@ -1,0 +1,86 @@
+---
+layout: en
+title: Home
+---
+<section class="testata">
+  <div class="intestazione">
+    <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="DotCAD logo">
+    <h1>DotCAD</h1>
+  </div>
+  <div class="filmato">
+    <video class="presentazione" src="{{ '/assets/Sequence%2001.mp4' | relative_url }}" width="2880" height="1200" autoplay muted loop playsinline disablepictureinpicture aria-label="DotCAD in action"></video>
+    <input class="scorrimento" type="range" min="0" max="1000" value="0" aria-label="Position in the video">
+  </div>
+  <script>
+    (() => {
+      const video = document.querySelector('.presentazione'), barra = document.querySelector('.scorrimento');
+      // --fatto colora la parte di barra gia' vista
+      const colora = () => barra.style.setProperty('--fatto', barra.value / 10 + '%');
+      video.addEventListener('timeupdate', () => { if (video.duration) { barra.value = 1000 * video.currentTime / video.duration; colora(); } });
+      barra.addEventListener('input', () => { if (video.duration) video.currentTime = video.duration * barra.value / 1000; colora(); });
+    })();
+  </script>
+  <p>A <strong>next-generation editor/simulator</strong> for residential and industrial electrical diagrams, hard-wired logic and PLCs (ladder, FBD, GRAFCET). Written from scratch, free for Windows, made for schools and compatible with the <code>.cad</code> files of CADe_SIMU.</p>
+  <a class="bottone" href="https://github.com/gio-dot/DotCAD/releases/latest">Download for Windows</a>
+  <span class="nota">Version 1.0.0 - Windows 64 bit</span>
+</section>
+
+<h2>Main features</h2>
+<ul class="caratteristiche">
+  <li><strong>Large component library</strong>Protections, motors, sensors, contactors, pneumatics, inverters and more.</li>
+  <li><strong>Circuit simulation</strong>Realistic simulation of circuits, hard-wired logic and PLCs with ladder, FBD and GRAFCET.</li>
+  <li><strong>Compatible with CADe_SIMU</strong>Opens and saves <code>.cad</code> files: existing drawings can be reused.</li>
+</ul>
+
+<h2>What's new</h2>
+<div class="riquadro">
+<strong>Interface</strong>
+<ul class="novita">
+  <li>Modern, scalable interface so icons and controls are always the right size. Accent color of your choice.</li>
+  <li>Drawing area centered on the screen, with a small cross showing the origin.</li>
+  <li>Toolbars that can be placed anywhere.</li>
+  <li>Component bars that can be placed and expanded, with descriptions of the objects.</li>
+  <li>Library search by name: type a few letters and find the component right away.</li>
+  <li>Continuous zoom on the cursor and free panning of the sheet with the mouse: the drawing is always centered where you need it.</li>
+  <li>Page to review and edit the keyboard shortcuts of the program's functions: faster, more comfortable drawing with configurable quick commands.</li>
+</ul>
+</div>
+<div class="riquadro">
+<strong>Drawing</strong>
+<ul class="novita">
+  <li>Magnetic tips on wires and component pins, automatic L-shaped paths: drawing becomes very easy and error-free.</li>
+  <li>Wire path shaping by dragging: get the perfect drawing in a few clicks.</li>
+  <li>Moving components with connected wires and automatic re-routing of the paths.</li>
+  <li>Error checking while you draw: DotCAD prevents overlapping objects, wires passing under components, graphic lines attached to pins and wires, and wrong GRAFCET links, refusing the operation with a message.</li>
+  <li>New text editor with multi-line text and font choice.</li>
+  <li>New image insertion in the drawing: multiple images and bring forward, send backward, bring to front, send to back options.</li>
+</ul>
+</div>
+<div class="riquadro">
+<strong>Editing</strong>
+<ul class="novita">
+  <li>Select only the objects fully inside the box or also the ones it touches. Object filter in the selection for wires, texts, objects, graphics, etc.</li>
+  <li>Multiple selection with CTRL + click.</li>
+  <li>Select same name: pick an object and one command selects all the others with the same name. Select all (Ctrl+A) is also available.</li>
+  <li>Multiple editing of the selected objects: names, thicknesses, colors, rotation, mirroring, etc.</li>
+  <li>Rename series: automatically numbers a group of selected objects, for example S4, S5, S6.</li>
+  <li>NET selection and NET highlight: to edit or highlight whole NETs at once.</li>
+  <li>Copy/paste between different files.</li>
+</ul>
+</div>
+<div class="riquadro">
+<strong>Simulation and files</strong>
+<ul class="novita">
+  <li>DRC error checking: wiring errors, wrong names, short circuits, etc. are reported with purple dots and a descriptive banner.</li>
+  <li>Sounds (can be turned off) for all electromechanical and pneumatic elements.</li>
+  <li>Direct link for simulation in <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener noreferrer"><strong>BridgeVee</strong></a> and <a href="https://factoryio.com/mhj-edition" target="_blank" rel="noopener noreferrer"><strong>Factory IO</strong></a>.</li>
+  <li>Local or external-software simulation: locally the input/output tables are operated by hand; with BridgeVee or Factory IO connected the commands come from the external simulator.</li>
+  <li>Minimal CPU usage: fast simulation even on low-end PCs.</li>
+  <li>Multi-page display and simulation (up to 4 windows).</li>
+  <li>Optimized GRAFCET with a reset pin to the initial step and highlighted transition state.</li>
+  <li>Automatic GRAFCET step numbering: number the initial steps by hand and DotCAD numbers all the connected steps in sequence.</li>
+  <li>Print menu with automatic fitting and centering.</li>
+  <li>Backup and restore of all program settings to a file.</li>
+  <li>Automatic online update.</li>
+</ul>
+</div>

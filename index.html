@@ -22,7 +22,7 @@ title: Home
   </script>
   <p>Un <strong>editor/simulatore di nuova generazione</strong> per schemi elettrici civili e industriali, logica cablata e PLC (ladder, FBD, GRAFCET). Scritto da zero, gratuito per Windows, pensato per la scuola e compatibile con i file <code>.cad</code> di CADe_SIMU.</p>
   <a class="bottone" href="https://github.com/gio-dot/DotCAD/releases/latest">Scarica per Windows</a>
-  <span class="nota">Versione 0.9.5 - Windows 64 bit</span>
+  <span class="nota">Versione 1.0.0 - Windows 64 bit</span>
 </section>
 
 <h2>Caratteristiche principali</h2>
@@ -84,3 +84,7 @@ title: Home
   <li>Aggiornamento automatico online.</li>
 </ul>
 </div>
+<script>
+  // prima visita da un browser non italiano: si apre la versione inglese (la scelta fatta con i link a sinistra resta memorizzata)
+  (() => { try { if (!localStorage.getItem('lingua') && !(navigator.language || 'it').toLowerCase().startsWith('it')) location.replace('en/'); } catch (e) {} })();
+</script>

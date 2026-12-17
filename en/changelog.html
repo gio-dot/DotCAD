@@ -1,0 +1,106 @@
+---
+layout: en
+title: Changelog
+---
+<h1>Changelog</h1>
+<p>What's new in each version of DotCAD, most recent first.</p>
+
+<div class="riquadro">
+<strong>Version 1.0.0 - 18/12/2026</strong>
+<ul class="novita">
+  <li>DotCAD in five languages: Italian, English, Español, Français, Deutsch. Menus, toolbars, component names, windows, error messages and simulation faults are translated; the language is chosen in File &gt; Settings &gt; Language and applies at the next start. The translations have not yet been reviewed by native speakers: feedback is welcome.</li>
+  <li>The installer is in five languages and opens in the Windows language.</li>
+  <li>Autosave: switch in the General toolbar; every N minutes (Settings &gt; General) it saves the modified drawings that already have a file, in other tabs too.</li>
+  <li>Simulation: toolbars and side panels are always hidden, only the Simulation bar with the stop button remains.</li>
+  <li>The version number appears in the window title.</li>
+  <li>New Report an issue link in the About window and on the website.</li>
+</ul>
+</div>
+
+<div class="riquadro">
+<strong>Version 0.9.5 - 17/12/2026</strong>
+<ul class="novita">
+  <li>Updates: the program uses the Windows proxy with the user's credentials (school and company networks); if the check or the download fails it shows the reason and offers to open the website to download the version with the browser.</li>
+  <li>Installation: DotCAD always appears among the programs for .cad files (Open with and Default apps); new File &gt; Associate .cad files with DotCAD command.</li>
+  <li>GRAFCET: tools named after the standard (OR divergence and convergence, double parallelism line, AND divergence and convergence); sequences are drawn with two clicks, like wires; links and parallelism lines in dark blue; the name and function of transitions are shown above and below the condition.</li>
+  <li>GRAFCET: GRAFCET objects can no longer overlap each other or texts, a transition can no longer straddle a step, and graphic lines can no longer be attached to the objects; the operation is refused with a message.</li>
+  <li>New Number the GRAFCET steps function (Edit menu and right-click menu): initial steps are numbered by hand, the other connected ones continue the numbering.</li>
+  <li>Safety rules that also apply to electrical diagrams, ladder and hard-wired logic: no components on top of each other, no wires passing under a component, no graphic lines starting from terminals or wires. The error check (DRC) also reports them in existing drawings.</li>
+  <li>Wires: a new segment starting from the tip of another wire (ladder too) takes the same style and merges immediately with the starting one.</li>
+  <li>New Select all (Ctrl+A) and Select same name commands (Edit menu and right-click menu).</li>
+  <li>Ladder: the bar starts with a + terminal and a red wire.</li>
+  <li>Simulation: an earth terminal connected to a phase or a neutral shows the fault banner and trips the upstream residual-current device; the earth terminal on a transformer secondary causes no leakage.</li>
+  <li>Input/output tables: title "exchange with Simulators", variables of at most 5 characters, Byte field before the variables and clearly visible, function field removed; inputs light blue and outputs red.</li>
+  <li>Contacts 7000, 7002, 7003: name moved half a square to the right; fuse 5005: name one square further right, at the same distance from the body with rotation and mirroring.</li>
+  <li>Off-page references 4013 and 4014: the text rotates with the object while staying parallel to the body.</li>
+  <li>Ladder in simulation: active coil in blue like the contacts, smaller blue rectangle on the contacts.</li>
+</ul>
+</div>
+
+<div class="riquadro">
+<strong>Version 0.9.4 - 16/12/2026</strong>
+<ul class="novita">
+  <li>Saving: wires are written from left to right and from top to bottom, for CADe_SIMU compatibility. Previously some connections (for example the terminals of a relay) appeared unpowered.</li>
+  <li>Error checking (DRC): no longer reports as a short circuit the alternative paths chosen by the operator (for example direct or reversed phase sequence on the same load).</li>
+  <li>Copy and Cut (Ctrl+C, Ctrl+X and menu) now take the whole selection, not just the last element. Copied wires no longer carry the number of the originals.</li>
+  <li>Protections: with a downstream short circuit, fuses, circuit breakers, thermal-magnetic breakers (phase/phase and phase/neutral) and residual-current devices (leakage to earth) trip. Only the device on the fault path trips, breakers first and then fuses; they are reset with a click.</li>
+  <li>Three-phase resistor: no longer re-powers the other phases through the star point (fixes the odd effect between Q1 and F7 in the Tavola 2.11 drawing).</li>
+  <li>Thermal relay 6007: the click simulates tripping and opens only the contacts connected with the same name; the power poles stay closed.</li>
+  <li>Mechanical interlock (2009): the two fields are active by default; if the contacts of one name are operated, those of the other name are not (coils are). Black with one side operated, red if both are tried.</li>
+  <li>Undervoltage relays (9044, 9045): once tripped they are reset only by hand, with a click; blades and small squares drawn correctly open and closed.</li>
+  <li>Switches 6000-6004: the small squares stay attached to the blades even when closed.</li>
+  <li>Electrical socket (3020): when powered it turns yellow inside with a thicker red outline.</li>
+  <li>Component function: now shown on all components with the Show tick (except GRAFCET), also on the socket, power supplies, ladder blocks, PLC and pneumatics; on lamps 9008 and 9009 the name is closer to the body.</li>
+  <li>Letters inside relays (9040-9043, 1070-1073) centered and correct with rotation; in motors the inner text follows the body and the name keeps its position.</li>
+  <li>A wire starting from the magnet of another wire takes the color of that wire.</li>
+  <li>Multiple editing: the color of lamps and indicators can now be changed too. The Show ticks of the connections also hide terminal names in 2D components.</li>
+  <li>New Rename series function (Edit menu and right-click menu): numbers the selected components with a name and a starting number, for example S4, S5, S6.</li>
+  <li>About: links to the DotCAD website and to BridgeVee; aligned buttons.</li>
+  <li>Toolbars: new starting position (General and Simulation on top; Wires, 2D components, Edit and Drawing below).</li>
+</ul>
+</div>
+
+<div class="riquadro">
+<strong>Version 0.9.3 - 15/12/2026</strong>
+<ul class="novita">
+  <li>Input table: now also operates the objects of the electrical diagram with the same name (push buttons, limit switches, sensors, contacts).</li>
+  <li>Local simulation: inputs at 1 in the table are highlighted in red.</li>
+  <li>With Factory IO or BridgeVee connected, clicks on the input table and on objects with the same name are not accepted.</li>
+  <li>Error checking (DRC): also reports short circuits.</li>
+</ul>
+</div>
+
+<div class="riquadro">
+<strong>Version 0.9.2 - 14/12/2026</strong>
+<ul class="novita">
+  <li>Ladder: contacts also follow the push button or switch with the same name.</li>
+  <li>Ladder: Set and Reset coils stay on as long as the memory is active.</li>
+  <li>Ladder: name and function closer to contacts and coils, without overlaps.</li>
+  <li>GRAFCET: timed actions show the set time and the seconds left.</li>
+  <li>GRAFCET: an NC push button wired to an input activates the negated "Reset steps" when pressed.</li>
+  <li>Wires and graphics being drawn already have their final color and thickness.</li>
+</ul>
+</div>
+
+<div class="riquadro">
+<strong>Version 0.9.1 - 14/12/2026</strong>
+<ul class="novita">
+  <li>FBD with PLC and input/output tables: inputs drive the logic and logic outputs drive the terminals.</li>
+  <li>Wire length editable with the small squares at the ends of the selected wire.</li>
+  <li>Graphics resizable with the small squares.</li>
+  <li>GRAFCET: Reset steps also accepts PLC inputs, logic outputs and ladder coils.</li>
+  <li>Toolbars with square, uniform buttons.</li>
+  <li>Dedicated icon for .cad files associated with DotCAD.</li>
+</ul>
+</div>
+
+<div class="riquadro">
+<strong>Version 0.9.0 - 14/12/2026</strong>
+<ul class="novita">
+  <li>Editor and simulator for residential and industrial electrical diagrams, hard-wired logic, PLCs with ladder, FBD (without PLC link) and GRAFCET.</li>
+  <li>Opens and saves the <code>.cad</code> files of CADe_SIMU.</li>
+  <li>Error checking, tabs and side-by-side sheets, customizable shortcuts, settings backup.</li>
+  <li>Link with BridgeVee and Factory IO.</li>
+  <li>Windows installer and automatic online update.</li>
+</ul>
+</div>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} - DotCAD</title>
+  <meta name="description" content="Editor and simulator for electrical diagrams, ladder and GRAFCET for teaching">
+  <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/sito.css' | relative_url }}">
+</head>
+<body>
+  <aside class="lato">
+    <a class="marchio" href="{{ '/en/' | relative_url }}"><img src="{{ '/assets/img/favicon.png' | relative_url }}" alt="">DotCAD</a>
+    <nav>
+      <a {% if page.title == 'Home' %}class="attiva"{% endif %} href="{{ '/en/' | relative_url }}">Home</a>
+      <a {% if page.title == 'Screenshots' %}class="attiva"{% endif %} href="{{ '/en/screenshot.html' | relative_url }}">Screenshots</a>
+      <a {% if page.title == 'Changelog' %}class="attiva"{% endif %} href="{{ '/en/changelog.html' | relative_url }}">Changelog</a>
+      <a href="https://github.com/gio-dot/DotCAD/issues" target="_blank" rel="noopener">Report an issue &#8599;</a>
+    </nav>
+    <div class="lingue">
+      <a data-lingua="it" href="#">Italiano</a>
+      <a class="attiva" data-lingua="en" href="#">English</a>
+    </div>
+    <div class="collegati">
+      <span>3D simulation</span>
+      <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener"><img src="{{ '/assets/img/bridgevee.png' | relative_url }}" alt="">BridgeVee &#8599;</a>
+    </div>
+  </aside>
+  <div class="pagina">
+    <main>
+{{ content }}
+    </main>
+    <footer>DotCAD is a free program by Prof. G. Angelucci. It is not affiliated with or endorsed by CADe_SIMU (or its author), Factory I/O or MHJ-Software. Product names are mentioned only to indicate interoperability.</footer>
+  </div>
+  <script>
+    // selettore di lingua: la stessa pagina nell'altra lingua (le pagine inglesi stanno nella cartella en/); la scelta resta memorizzata
+    document.querySelectorAll('.lingue a').forEach(a => {
+      const p = location.pathname.replace(/\/en\/(?=[^\/]*$)/, '/');
+      a.href = a.dataset.lingua === 'en' ? p.replace(/\/([^\/]*)$/, '/en/$1') : p;
+      a.addEventListener('click', () => { try { localStorage.setItem('lingua', a.dataset.lingua); } catch (e) {} });
+    });
+  </script>
+</body>
+</html>
