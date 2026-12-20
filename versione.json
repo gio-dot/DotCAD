@@ -1,8 +1,10 @@
 {
-    "versione":  "1.0.1",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.0.1/DotCAD-1.0.1-setup.exe",
-    "sha256":  "4c258853b8d6603362cfce332017b4220849a0c64ac8d509af1641e5f5284c49",
+    "versione":  "1.0.2",
+    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.0.2/DotCAD-1.0.2-setup.exe",
+    "sha256":  "25b093fd37f865a9a51c434ccf803f7cc5a123bfcf1fe3d8ecebe124cbeb9e5c",
     "note":  [
+                 "Versione 1.0.2 - Ruota e specchia agiscono su tutta la selezione intorno al centro comune (compresi fili, giunzioni e forme); i nuovi comandi Ruota ciascuno (Ctrl+R, Ctrl+Maiusc+R) girano ogni componente su se stesso.",
+                 "Trasformatori: primario sui morsetti in alto (dal secondario è un corto; tra due morsetti uguali non alimenta), secondario isolato e indipendente dalla rete.",
                  "Versione 1.0.1 - Simulazione: nuova scelta PC_Simu all\u0027avvio, con le tabelle ingressi/uscite; DotCAD scambia i dati tramite gli appunti di Windows, come CADe_SIMU.",
                  "Fili: agli oggetti ladder si collega solo il filo rosso e agli oggetti GRAFCET solo il collegamento GRAFCET. Vale mentre si disegna; i disegni esistenti con altri fili non si segnalano e si simulano.",
                  "Forme: nelle Proprietà (clic destro) si scelgono colore del contorno, spessore, riempimento e colore del riempimento, anche diverso dal contorno; CADe_SIMU le mostra uguali.",
