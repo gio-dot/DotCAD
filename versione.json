@@ -1,8 +1,11 @@
 {
-    "versione":  "1.0.2",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.0.2/DotCAD-1.0.2-setup.exe",
-    "sha256":  "25b093fd37f865a9a51c434ccf803f7cc5a123bfcf1fe3d8ecebe124cbeb9e5c",
+    "versione":  "1.0.3",
+    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.0.3/DotCAD-1.0.3-setup.exe",
+    "sha256":  "a739d8be996c4fdc0f1e47ec9adcd689a8b0b8c1872a8af29ac4737ef9f9dd8d",
     "note":  [
+                 "Versione 1.0.3 - LOGO!: passando con la punta magnetica su un morsetto d\u0027uscita della CPU o dell\u0027espansione compare la sigla del contatto (Q1-1, Q1-2, ...).",
+                 "LOGO! e S7: i moduli (CPU ed espansioni) si possono affiancare a contatto, come nella realtà; prima l\u0027editor non lasciava avvicinarli.",
+                 "Tabella ingressi: la casella NC su una riga fa disegnare in rosso, con il simbolo NC, i contatti con quel nome (pulsanti, finecorsa, selettori, relè termici, sensori e fotocellule). Nel file restano disegnati NA e CADe_SIMU li simula come sempre; in DotCAD la riga parte a 1 e il contatto è chiuso a riposo e aperto quando in macchina è azionato.",
                  "Versione 1.0.2 - Ruota e specchia agiscono su tutta la selezione intorno al centro comune (compresi fili, giunzioni e forme); i nuovi comandi Ruota ciascuno (Ctrl+R, Ctrl+Maiusc+R) girano ogni componente su se stesso.",
                  "Trasformatori: primario sui morsetti in alto (dal secondario è un corto; tra due morsetti uguali non alimenta), secondario isolato e indipendente dalla rete.",
                  "Versione 1.0.1 - Simulazione: nuova scelta PC_Simu all\u0027avvio, con le tabelle ingressi/uscite; DotCAD scambia i dati tramite gli appunti di Windows, come CADe_SIMU.",
