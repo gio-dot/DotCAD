@@ -1,8 +1,15 @@
 {
-    "versione":  "1.0.3",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.0.3/DotCAD-1.0.3-setup.exe",
-    "sha256":  "a739d8be996c4fdc0f1e47ec9adcd689a8b0b8c1872a8af29ac4737ef9f9dd8d",
+    "versione":  "1.1.0",
+    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.1.0/DotCAD-1.1.0-setup.exe",
+    "sha256":  "013813ab9c147cf7655957e9a0871a0c05a2cadec0aaa22480c1c5df28b6ea6f",
     "note":  [
+                 "Versione 1.1.0 - Segnali analogici: tabelle ingressi (IW100...) e uscite (QW100...) da 0 a 27648, con cursori in simulazione e scambio con Factory IO.",
+                 "Ladder: blocchi in stile S7-1200: MOVE, calcoli, confronti, scorrimenti, NORM_X, SCALE_X, CONV, LIMIT e CALCULATE.",
+                 "Ladder: blocco PID didattico, con ingressi per variare Kp e abilitare le parti I e D, e pulsante Info con le formule.",
+                 "Tabella di controllo (Ctrl+T) per vedere, nominare e cambiare le variabili; grafico di processo fino a 6 variabili nel tempo.",
+                 "Elenco a discesa delle variabili in ladder, FBD e GRAFCET.",
+                 "CADe_SIMU non mostra i nuovi blocchi, ma li conserva nel file.",
+                 "Corretto: contatti chiamati con l\u0027indirizzo di un ingresso; testi con # o * che rovinavano il file salvato.",
                  "Versione 1.0.3 - LOGO!: passando con la punta magnetica su un morsetto d\u0027uscita della CPU o dell\u0027espansione compare la sigla del contatto (Q1-1, Q1-2, ...).",
                  "LOGO! e S7: i moduli (CPU ed espansioni) si possono affiancare a contatto, come nella realtà; prima l\u0027editor non lasciava avvicinarli.",
                  "Tabella ingressi: la casella NC su una riga fa disegnare in rosso, con il simbolo NC, i contatti con quel nome (pulsanti, finecorsa, selettori, relè termici, sensori e fotocellule). Nel file restano disegnati NA e CADe_SIMU li simula come sempre; in DotCAD la riga parte a 1 e il contatto è chiuso a riposo e aperto quando in macchina è azionato.",

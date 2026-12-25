@@ -14,7 +14,7 @@ body:
     attributes:
       label: Versione di DotCAD / DotCAD version
       description: La trovi in Informazioni (o nel titolo della finestra) / See About (or the window title)
-      placeholder: "1.0.3"
+      placeholder: "1.1.0"
     validations:
       required: true
   - type: dropdown

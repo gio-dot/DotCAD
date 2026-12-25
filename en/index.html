@@ -22,7 +22,7 @@ title: Home
   </script>
   <p>A <strong>next-generation editor/simulator</strong> for residential and industrial electrical diagrams, hard-wired logic and PLCs (ladder, FBD, GRAFCET). Written from scratch, free for Windows, made for schools and compatible with the <code>.cad</code> files of CADe_SIMU.</p>
   <a class="bottone" href="https://github.com/gio-dot/DotCAD/releases/latest">Download for Windows</a>
-  <span class="nota">Version 1.0.3 - Windows 64 bit</span>
+  <span class="nota">Version 1.1.0 - Windows 64 bit</span>
 </section>
 
 <h2>Main features</h2>
@@ -33,6 +33,17 @@ title: Home
 </ul>
 
 <h2>What's new</h2>
+<div class="riquadro">
+<strong>PLC, analog signals and control</strong>
+<ul class="novita">
+  <li><strong>Analog signals</strong>: input and output tables (0-27648), with sliders in simulation and exchange with Factory IO.</li>
+  <li><strong>Numbers in ladder</strong>, with TIA Portal (S7-1200) style blocks: MOVE, math, CALCULATE, comparisons, shift and rotate, NORM_X, SCALE_X, CONV and LIMIT.</li>
+  <li>Teaching <strong>PID controller</strong>: gain adjustable from the program, integral and derivative parts enabled on the fly, explanation and formulas one click away.</li>
+  <li><strong>Watch table</strong> to see, name and change variables during simulation.</li>
+  <li><strong>Process chart</strong>: up to 6 variables over time, to see how the plant responds and tune the controller.</li>
+  <li>The new blocks work in DotCAD: CADe_SIMU does not show them, but keeps them in the file.</li>
+</ul>
+</div>
 <div class="riquadro">
 <strong>Interface</strong>
 <ul class="novita">
@@ -73,8 +84,8 @@ title: Home
 <ul class="novita">
   <li>DRC error checking: wiring errors, wrong names, short circuits, etc. are reported with purple dots and a descriptive banner.</li>
   <li>Sounds (can be turned off) for all electromechanical and pneumatic elements.</li>
-  <li>Direct link for simulation in <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener noreferrer"><strong>BridgeVee</strong></a> and <a href="https://factoryio.com/mhj-edition" target="_blank" rel="noopener noreferrer"><strong>Factory IO</strong></a>.</li>
-  <li>Local or external-software simulation: locally the input/output tables are operated by hand; with BridgeVee or Factory IO connected the commands come from the external simulator.</li>
+  <li>Direct link for simulation in <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener noreferrer"><strong>BridgeVee</strong></a>, <a href="https://factoryio.com/mhj-edition" target="_blank" rel="noopener noreferrer"><strong>Factory IO</strong></a> and <strong>PC_SIMU</strong>.</li>
+  <li>Local or external-software simulation: locally the input/output tables are operated by hand; with BridgeVee, Factory IO or PC_SIMU connected the commands come from the external simulator.</li>
   <li>Minimal CPU usage: fast simulation even on low-end PCs.</li>
   <li>Multi-page display and simulation (up to 4 windows).</li>
   <li>Optimized GRAFCET with a reset pin to the initial step and highlighted transition state.</li>

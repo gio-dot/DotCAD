@@ -22,7 +22,7 @@ title: Home
   </script>
   <p>Un <strong>editor/simulatore di nuova generazione</strong> per schemi elettrici civili e industriali, logica cablata e PLC (ladder, FBD, GRAFCET). Scritto da zero, gratuito per Windows, pensato per la scuola e compatibile con i file <code>.cad</code> di CADe_SIMU.</p>
   <a class="bottone" href="https://github.com/gio-dot/DotCAD/releases/latest">Scarica per Windows</a>
-  <span class="nota">Versione 1.0.3 - Windows 64 bit</span>
+  <span class="nota">Versione 1.1.0 - Windows 64 bit</span>
 </section>
 
 <h2>Caratteristiche principali</h2>
@@ -33,6 +33,17 @@ title: Home
 </ul>
 
 <h2>Novità</h2>
+<div class="riquadro">
+<strong>PLC, segnali analogici e regolazione</strong>
+<ul class="novita">
+  <li><strong>Segnali analogici</strong>: tabelle ingressi e uscite (0-27648), con cursori in simulazione e scambio con Factory IO.</li>
+  <li><strong>Numeri nel ladder</strong>, con blocchi in stile TIA Portal (S7-1200): MOVE, calcoli, CALCULATE, confronti, scorrimenti e rotazioni, NORM_X, SCALE_X, CONV e LIMIT.</li>
+  <li><strong>Regolatore PID</strong> didattico: guadagno variabile dal programma, parti integrale e derivativa abilitabili al volo, spiegazione e formule a portata di clic.</li>
+  <li><strong>Tabella di controllo</strong> per vedere, nominare e cambiare le variabili durante la simulazione.</li>
+  <li><strong>Grafico di processo</strong>: fino a 6 variabili nel tempo, per vedere come risponde l'impianto e tarare il regolatore.</li>
+  <li>I nuovi blocchi funzionano in DotCAD: CADe_SIMU non li mostra, ma li conserva nel file.</li>
+</ul>
+</div>
 <div class="riquadro">
 <strong>Interfaccia</strong>
 <ul class="novita">
@@ -73,8 +84,8 @@ title: Home
 <ul class="novita">
   <li>Controllo errori DRC: gli errori di collegamento, nomi sbagliati, cortocircuiti etc. sono segnalati con pallini viola e banner descrittivo.</li>
   <li>Suoni (disattivabili) per tutti gli elementi elettromeccanici e pneumatici.</li>
-  <li>Collegamento diretto per la simulazione in <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener noreferrer"><strong>BridgeVee</strong></a> e <a href="https://factoryio.com/mhj-edition" target="_blank" rel="noopener noreferrer"><strong>Factory IO</strong></a>.</li>
-  <li>Simulazione locale o con software esterno: in locale le tabelle ingressi/uscite si comandano a mano; con BridgeVee o Factory IO collegati i comandi arrivano dal simulatore esterno.</li>
+  <li>Collegamento diretto per la simulazione in <a href="https://gio-dot.github.io/BridgeVee/" target="_blank" rel="noopener noreferrer"><strong>BridgeVee</strong></a>, <a href="https://factoryio.com/mhj-edition" target="_blank" rel="noopener noreferrer"><strong>Factory IO</strong></a> e <strong>PC_SIMU</strong>.</li>
+  <li>Simulazione locale o con software esterno: in locale le tabelle ingressi/uscite si comandano a mano; con BridgeVee, Factory IO o PC_SIMU collegati i comandi arrivano dal simulatore esterno.</li>
   <li>Consumo di risorse CPU minimo: velocità di simulazione anche su PC poco performanti.</li>
   <li>Visualizzazione e simulazione multipagina (fino a 4 finestre).</li>
   <li>GRAFCET ottimizzato con pin di reset al passo iniziale e stato delle transizioni evidenziato.</li>
