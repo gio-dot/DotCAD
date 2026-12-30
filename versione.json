@@ -1,13 +1,8 @@
 {
-    "versione":  "1.2.0",
-    "url":  "https://github.com/gio-dot/DotCAD/releases/download/v1.2.0/DotCAD-1.2.0-setup.exe",
-    "sha256":  "702930270bd96fc08f4c723b43867e5cae94b8e18590a7766b93a5611b5d76be",
-    "note":  [
-                 "Versione 1.2.0 - Automation Lab: impianti virtuali animati comandati dal tuo programma (sfera su asta, linea di imbottigliamento, cisterna), con suoni.",
-                 "Potenziometro e ingressi analogici a filo: blocco AI e ingressi 0..10 V dell\u0027S7-1200.",
-                 "PID: nuovo ingresso P_Enable, bit collegabili ai contatti, finestra delle proprietà riordinata.",
-                 "Tabella variabili con alias dello schema e NC; Factory IO, PC_SIMU e BridgeVee si collegano anche senza tabelle I/O sul foglio.",
-                 "Barre di libreria: si stringono trascinando il bordo, e la prima volta DotCAD lo mostra.",
-                 "Spostando un componente i fili si riordinano meglio; corretti incolla tra disegni, bobine che restavano attive e fili sui blocchi PLC generico."
-             ]
+    "versione": "1.2.1",
+    "url": "https://github.com/gio-dot/DotCAD/releases/download/v1.2.1/DotCAD-1.2.1-setup.exe",
+    "sha256": "82bb72d03c081b545651ca2a64467f520e90b0ffb9a53745d447e3e476797c98",
+    "note": [
+        "Versione 1.2.1 - Tour guidato a fumetti, proposto dopo l'aggiornamento e sempre disponibile dal menu ? > Tour guidato."
+    ]
 }
