@@ -1,8 +1,8 @@
 {
-    "versione": "1.2.1",
-    "url": "https://github.com/gio-dot/DotCAD/releases/download/v1.2.1/DotCAD-1.2.1-setup.exe",
-    "sha256": "82bb72d03c081b545651ca2a64467f520e90b0ffb9a53745d447e3e476797c98",
+    "versione": "1.2.2",
+    "url": "https://github.com/gio-dot/DotCAD/releases/download/v1.2.2/DotCAD-1.2.2-setup.exe",
+    "sha256": "3851e596c0e669238906d2005df030e805afc7aecd4f35bd7adac4cb7fb95457",
     "note": [
-        "Versione 1.2.1 - Tour guidato a fumetti, proposto dopo l'aggiornamento e sempre disponibile dal menu ? > Tour guidato."
+        "Versione 1.2.2 - Tour guidato: può andare avanti da solo e mostra lingua, scorciatoie e backup. Nel menu ? le voci Scorciatoie da tastiera e Lingua."
     ]
 }
